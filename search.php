@@ -78,7 +78,7 @@ $categories = get_all_categories($conn);
 		    </div>
 		  </div>
 		</nav><br>
-		Search result for <b><?=$key?></b>
+		Search result for <b><?=htmlspecialchars($key, ENT_QUOTES)?></b>
 
 		<div class="d-flex pt-3">
 			<?php if ($books == 0){ ?>
@@ -88,7 +88,7 @@ $categories = get_all_categories($conn);
         	     <img src="img/empty-search.png" 
         	          width="100">
         	     <br>
-				  The key <b>"<?=$key?>"</b> didn't match to any record
+				  The key <b>"<?=htmlspecialchars($key, ENT_QUOTES)?>"</b> didn't match to any record
 		           in the database
 			  </div>
 			<?php }else{ ?>
